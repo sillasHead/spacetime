@@ -11,22 +11,22 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@rocketseat/eslint-config": "^1.2.0",
+    "@rocketseat/eslint-config": "^3.0.12",
     "@types/node": "^20.1.7",
     "dotenv": "^16.0.3",
-    "eslint": "^8.40.0",
+    "eslint": "^10.17.0",
     "prisma": "^4.14.1",
     "tsx": "^3.12.7",
     "typescript": "^5.0.4"
   },
   "dependencies": {
     "@fastify/cors": "^8.2.1",
-    "@fastify/jwt": "^6.7.1",
-    "@fastify/multipart": "^7.6.0",
-    "@fastify/static": "^6.10.1",
+    "@fastify/jwt": "^10.2.9",
+    "@fastify/multipart": "^10.1.10",
+    "@fastify/static": "^11.0.0",
     "@prisma/client": "^4.14.1",
     "axios": "^1.4.0",
-    "fastify": "^4.17.0",
-    "zod": "^3.21.4"
+    "fastify": "^5.12.6",
+    "zod": "^4.6.6"
   }
 }
